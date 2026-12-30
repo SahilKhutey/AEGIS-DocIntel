@@ -47,11 +47,26 @@ class LoopbackProxyHandler(http.server.BaseHTTPRequestHandler):
     def do_DELETE(self):
         self._proxy_request("DELETE")
 
+    def do_PATCH(self):
+        self._proxy_request("PATCH")
+
+    def do_HEAD(self):
+        self._proxy_request("HEAD")
+
+    def _allowed_cors_origin(self) -> str:
+        origin = self.headers.get("Origin", "")
+        if origin.startswith("http://127.0.0.1:") or origin.startswith("http://localhost:"):
+            return origin
+        config = getattr(self.server, "config", load_config())
+        port = config.get("network", {}).get("local_frontend_port", 3000)
+        return f"http://127.0.0.1:{port}"
+
     def do_OPTIONS(self):
         self.send_response(200)
-        self.send_header("Access-Control-Allow-Origin", "http://127.0.0.1:3000")
-        self.send_header("Access-Control-Allow-Methods", "GET, POST, PUT, DELETE, OPTIONS")
-        self.send_header("Access-Control-Allow-Headers", "Content-Type, Authorization, X-Workspace-ID")
+        self.send_header("Access-Control-Allow-Origin", self._allowed_cors_origin())
+        self.send_header("Vary", "Origin")
+        self.send_header("Access-Control-Allow-Methods", "GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type, Authorization, X-Workspace-ID, Idempotency-Key")
         self.end_headers()
 
     def _proxy_request(self, method: str):
@@ -105,10 +120,15 @@ class LoopbackProxyHandler(http.server.BaseHTTPRequestHandler):
             self.wfile.write(err_msg.encode("utf-8"))
 
 
+class ThreadingLoopbackServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
+    allow_reuse_address = True
+    daemon_threads = True
+
+
 def run_proxy(port: int = 3001, bind_addr: str = "127.0.0.1"):
     config = load_config()
     server_address = (bind_addr, port)
-    with socketserver.TCPServer(server_address, LoopbackProxyHandler) as httpd:
+    with ThreadingLoopbackServer(server_address, LoopbackProxyHandler) as httpd:
         httpd.config = config
         logger.info("Local proxy listening on http://%s:%d -> %s", bind_addr, port, config.get("network", {}).get("gateway_url"))
         httpd.serve_forever()

@@ -19,7 +19,11 @@
     <text x="35" y="160" fill="#64748b" font-family="monospace" font-size="12">HeadingTree.build()</text>
     <text x="35" y="185" fill="#10b981" font-family="monospace" font-size="12">Tables.preserve()</text>
     <text x="20" y="290" fill="#e2e8f0" font-family="sans-serif" font-size="14" font-weight="600">Reconstructs Layout</text>
-    <text x="20" y="320" fill="#94a3b8" font-family="sans-serif" font-size="13">Replaces flat text dumps with structural heading trees and 2D flow order.</text>
+    <text x="20" y="320" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">
+      <tspan x="20" dy="0">Replaces flat text dumps with</tspan>
+      <tspan x="20" dy="22">structural heading trees and</tspan>
+      <tspan x="20" dy="22">deterministic 2D reading order.</tspan>
+    </text>
   </g>
 
   <!-- Step 2 -->
@@ -33,7 +37,11 @@
     <text x="35" y="160" fill="#64748b" font-family="monospace" font-size="12">Coverage.submodular()</text>
     <text x="35" y="185" fill="#10b981" font-family="monospace" font-size="12">Redundancy.purge()</text>
     <text x="20" y="290" fill="#e2e8f0" font-family="sans-serif" font-size="14" font-weight="600">Maximizes Density</text>
-    <text x="20" y="320" fill="#94a3b8" font-family="sans-serif" font-size="13">Optimizes prompt context window mathematically to fit key facts without loss.</text>
+    <text x="20" y="320" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">
+      <tspan x="20" dy="0">Optimizes prompt context under</tspan>
+      <tspan x="20" dy="22">hard token budgets to maximize</tspan>
+      <tspan x="20" dy="22">marginal evidence coverage.</tspan>
+    </text>
   </g>
 
   <!-- Step 3 -->
@@ -47,7 +55,11 @@
     <text x="35" y="160" fill="#f59e0b" font-family="monospace" font-size="12">Contradiction.detect()</text>
     <text x="35" y="185" fill="#10b981" font-family="monospace" font-size="12">DiffMatrix.generate()</text>
     <text x="20" y="290" fill="#e2e8f0" font-family="sans-serif" font-size="14" font-weight="600">Cross-File Alignment</text>
-    <text x="20" y="320" fill="#94a3b8" font-family="sans-serif" font-size="13">Surfaces conflicting claims, metric shifts, and alterations across versions.</text>
+    <text x="20" y="320" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">
+      <tspan x="20" dy="0">Surfaces conflicting claims,</tspan>
+      <tspan x="20" dy="22">metric shifts, and alterations</tspan>
+      <tspan x="20" dy="22">across document revisions.</tspan>
+    </text>
   </g>
 
   <!-- Step 4 -->
@@ -61,6 +73,10 @@
     <text x="35" y="160" fill="#64748b" font-family="monospace" font-size="12">CitationBBox.bind()</text>
     <text x="35" y="185" fill="#10b981" font-family="monospace" font-size="12">AuditProof.hash()</text>
     <text x="20" y="290" fill="#e2e8f0" font-family="sans-serif" font-size="14" font-weight="600">Verified Schemas</text>
-    <text x="20" y="320" fill="#94a3b8" font-family="sans-serif" font-size="13">Exports schema-validated JSON with coordinates ready for downstream pipelines.</text>
+    <text x="20" y="320" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">
+      <tspan x="20" dy="0">Exports schema-validated JSON</tspan>
+      <tspan x="20" dy="22">with source coordinates ready</tspan>
+      <tspan x="20" dy="22">for downstream pipelines.</tspan>
+    </text>
   </g>
 </svg>

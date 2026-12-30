@@ -131,7 +131,7 @@ export default function EvaluationOnboardingPage() {
                 <Download className="w-4 h-4" />
                 Download AEGIS-Evaluation-0.1.0.zip (3.8 MB)
               </a>
-              <span className="text-xs text-[var(--muted)]">SHA-256 Verified · 0 Python files · Zero credentials</span>
+              <span className="text-xs text-[var(--muted)]">SHA-256 Verified · No backend engine · Zero credentials</span>
             </div>
 
             {/* Hash Box */}
@@ -192,7 +192,7 @@ export default function EvaluationOnboardingPage() {
             <Link href="/security" className="hover:underline">Privacy Notice</Link>
             <Link href="/features" className="hover:underline">Architecture Specification</Link>
           </div>
-          <div>Need help? Email <code>support@aegis-docintel.internal</code></div>
+          <div>Need help? Open an issue at <a href="https://github.com/SahilKhutey/AEGIS-DocIntel/issues" className="underline">GitHub Issues</a></div>
         </div>
       </div>
     </div>

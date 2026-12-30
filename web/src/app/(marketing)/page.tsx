@@ -63,7 +63,7 @@ export default function MarketingLandingPage() {
             </span>
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-500 border border-emerald-500/20">
               <ShieldCheck className="w-3.5 h-3.5" />
-              100% Grounded Coordinate Citations
+              Verifiable Coordinate Citations
             </span>
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-slate-500/10 text-slate-400 border border-slate-500/20">
               <Lock className="w-3.5 h-3.5" />

@@ -4,7 +4,7 @@
 
 #define MyAppName "AEGIS-DocIntel"
 #define MyAppVersion "1.0.0-beta.1"
-#define MyAppPublisher "Google DeepMind / AEGIS-DocIntel"
+#define MyAppPublisher "Sahil Khutey / AEGIS-DocIntel"
 #define MyAppURL "https://github.com/SahilKhutey/AEGIS-DocIntel"
 #define MyAppExeName "AEGIS-DocIntel.bat"
 
@@ -36,7 +36,7 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 
 [Files]
-Source: "..\..\..\client-template\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "..\..\..\client-template\*"; DestDir: "{app}"; Excludes: "*__pycache__*,*.pyc,*.pyo"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
 Name: "{userprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; IconFilename: "{app}\assets\icons\app-icon.ico"

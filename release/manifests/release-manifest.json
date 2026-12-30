@@ -4,21 +4,23 @@
   "channel": "beta",
   "platform": "windows-x64",
   "architecture": "x86_64",
-  "source_commit": "4ea186d8cdf4a943fbf8fc4874be586c9e2eade3",
-  "build_id": "build-windows-x64-20261119091830-d879b509",
-  "build_timestamp": "2026-11-19T09:18:30.063855+00:00",
+  "source_commit": "d0fc3fe0ee928faa61c8af1aae0d0f087de60c39",
+  "build_id": "build-windows-x64-20261230031307-172408d5",
+  "build_timestamp": "2026-12-30T03:13:07.230809+00:00",
+  "installer_format": "pe32plus-self-extracting",
+  "frontend_bundled": false,
   "artifacts": [
     {
       "filename": "AEGIS-DocIntel-Setup.exe",
       "rel_path": "installer/AEGIS-DocIntel-Setup.exe",
-      "sha256": "13b6f879c71bfbe08888fdcfd164cbe5018d4237ed8b9cc587ae4c7e51499a40",
-      "size_bytes": 34163
+      "sha256": "d80169419b9a8837fed3758be112e13d627818874dcac95eabd8c708456331b3",
+      "size_bytes": 66048
     },
     {
       "filename": "AEGIS-DocIntel-Portable.zip",
       "rel_path": "portable/AEGIS-DocIntel-Portable.zip",
-      "sha256": "8822a093d04901b481bb4c0a922c115a3e70abf276aa48483b4e0b91f2944993",
-      "size_bytes": 34058
+      "sha256": "f83eb3ec7b87b5dfed00d3d75d72110d70c57bdeb9b5a193361fc8467bc43438",
+      "size_bytes": 34244
     }
   ],
   "sbom": "client.cdx.json",

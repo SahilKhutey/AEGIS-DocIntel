@@ -1,20 +1,23 @@
 {
   "status": "PASSED",
   "version": "1.0.0-beta.1",
+  "installer_format": "pe32plus-self-extracting",
   "installer": {
     "exists": true,
-    "size_bytes": 34163,
-    "sha256": "13b6f879c71bfbe08888fdcfd164cbe5018d4237ed8b9cc587ae4c7e51499a40"
+    "size_bytes": 66048,
+    "sha256": "d80169419b9a8837fed3758be112e13d627818874dcac95eabd8c708456331b3"
   },
   "portable": {
     "exists": true,
-    "size_bytes": 34058,
-    "sha256": "8822a093d04901b481bb4c0a922c115a3e70abf276aa48483b4e0b91f2944993"
+    "size_bytes": 34244,
+    "sha256": "f83eb3ec7b87b5dfed00d3d75d72110d70c57bdeb9b5a193361fc8467bc43438"
   },
-  "manifest_hash": "5e77e5ee2838b92fd2af7ac36440a31e2139719d67cbda2a373ef0f22d967d72",
+  "manifest_hash": "756fcae9156a3264b70df0266b253bdbdc0eb88fdcdae6f1c9a79ba36d869b47",
+  "frontend_bundled": false,
   "checks": {
     "zero_leak": true,
     "clean_structure": true,
+    "installer_self_verify": true,
     "signatures_valid": true
   }
 }

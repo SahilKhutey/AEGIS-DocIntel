@@ -10,7 +10,7 @@
 
     <rect x="40" y="90" width="440" height="70" rx="8" fill="#0f172a" stroke="#3b82f6"/>
     <text x="60" y="120" fill="#e2e8f0" font-family="sans-serif" font-size="14" font-weight="600">Downloadable Windows Client</text>
-    <text x="60" y="142" fill="#94a3b8" font-family="sans-serif" font-size="12">0 Python files · 0 private keys · 0 credentials · Standalone launcher</text>
+    <text x="60" y="142" fill="#94a3b8" font-family="sans-serif" font-size="12">No backend engine · No private keys · Local proxy &amp; launcher</text>
 
     <path d="M260 160 L260 200" stroke="#3b82f6" stroke-width="2" stroke-dasharray="4 4"/>
 
@@ -39,7 +39,7 @@
     <g transform="translate(40, 185)">
       <rect width="470" height="75" rx="8" fill="#0f172a" stroke="#334155"/>
       <text x="25" y="35" fill="#34d399" font-family="sans-serif" font-size="20" font-weight="800">ZERO MODEL TRAINING</text>
-      <text x="25" y="58" fill="#94a3b8" font-family="sans-serif" font-size="12">Legally &amp; technically enforced zero-training on evaluator uploads</text>
+      <text x="25" y="58" fill="#94a3b8" font-family="sans-serif" font-size="12">Policy &amp; architecture isolated · No training on evaluator uploads</text>
     </g>
 
     <g transform="translate(40, 280)">

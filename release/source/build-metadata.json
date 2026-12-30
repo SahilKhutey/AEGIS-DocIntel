@@ -1,7 +1,8 @@
 {
-  "commit": "4ea186d8cdf4a943fbf8fc4874be586c9e2eade3",
+  "commit": "d0fc3fe0ee928faa61c8af1aae0d0f087de60c39",
   "version": "1.0.0-beta.1",
-  "build_id": "build-windows-x64-20261119091830-d879b509",
+  "build_id": "build-windows-x64-20261230031307-172408d5",
+  "installer_format": "pe32plus-self-extracting",
   "builder": "AEGIS Production Release Engineering",
-  "timestamp": "2026-11-19T09:18:30.063855+00:00"
+  "timestamp": "2026-12-30T03:13:07.230809+00:00"
 }

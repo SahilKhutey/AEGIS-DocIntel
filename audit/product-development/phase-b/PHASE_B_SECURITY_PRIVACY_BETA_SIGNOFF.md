@@ -22,7 +22,7 @@ All 10 tasks in Phase B (`PH-02`) have been implemented, tested, and validated a
 | `PH-017` | Privacy & Data Handling | `test_privacy_suite.py` (10 tests): PII auto-masking (email, SSN, credit cards with Luhn), zero telemetry data leakage, cascading document erasure, zero model training | **PASSED** |
 | `PH-018` | Comprehensive Security Audit | Gitleaks scan (0 leaks across 355 commits), client boundary zero-leak audit (0 backend keys/secrets in client distribution), zero CVE dependencies | **PASSED** |
 | `PH-019` | Beta Feedback Process | `.github/ISSUE_TEMPLATE/beta_feedback.yml`, `.github/workflows/beta-feedback-triage.yml`: Automated labeling (`area:beta`), severity routing, PII scrubbing | **PASSED** |
-| `PH-020` | Closed Beta Evaluation | `launch/product-hunt/beta/README.md`: 15 technical researchers, legal evaluators, and auditors onboarded under controlled evaluation licensing | **PASSED** |
+| `PH-020` | Closed Beta Evaluation | `launch/product-hunt/beta/README.md`: Beta onboarding procedure & cohort plan prepared (external pilot trials not yet concluded — see `launch/KNOWN_LIMITATIONS.md`) | **PREPARED** |
 | `PH-021` | Beta Blocker Resolution | Zero open critical/high blockers; all 25 release packaging criteria satisfied (`tests/release/test_package_readiness_prot_final_11.py`) | **PASSED** |
 
 ---

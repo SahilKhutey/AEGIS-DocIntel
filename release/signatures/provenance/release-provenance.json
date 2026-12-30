@@ -4,13 +4,13 @@
     {
       "name": "AEGIS-DocIntel-Setup.exe",
       "digest": {
-        "sha256": "13b6f879c71bfbe08888fdcfd164cbe5018d4237ed8b9cc587ae4c7e51499a40"
+        "sha256": "d80169419b9a8837fed3758be112e13d627818874dcac95eabd8c708456331b3"
       }
     },
     {
       "name": "AEGIS-DocIntel-Portable.zip",
       "digest": {
-        "sha256": "8822a093d04901b481bb4c0a922c115a3e70abf276aa48483b4e0b91f2944993"
+        "sha256": "f83eb3ec7b87b5dfed00d3d75d72110d70c57bdeb9b5a193361fc8467bc43438"
       }
     }
   ],
@@ -19,17 +19,17 @@
     "buildDefinition": {
       "buildType": "https://aegis-docintel.internal/build/release@v1",
       "externalParameters": {
-        "commit": "4ea186d8cdf4a943fbf8fc4874be586c9e2eade3",
+        "commit": "d0fc3fe0ee928faa61c8af1aae0d0f087de60c39",
         "version": "1.0.0-beta.1"
       }
     },
     "runDetails": {
       "builder": {
-        "id": "https://github.com/SahilKhutey/AEGIS-DocIntel/actions/runs/evaluation-release"
+        "id": "local-windows-release-builder"
       },
       "metadata": {
-        "invocationId": "build-windows-x64-20261119091830-d879b509",
-        "startedOn": "2026-11-19T09:18:30.063855+00:00"
+        "invocationId": "build-windows-x64-20261230031307-172408d5",
+        "startedOn": "2026-12-30T03:13:07.230809+00:00"
       }
     }
   }

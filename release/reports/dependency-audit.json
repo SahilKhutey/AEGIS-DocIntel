@@ -1,12 +1,8 @@
 {
-  "timestamp": "2026-11-19T09:18:30.063855+00:00",
+  "timestamp": "2026-12-30T03:13:07.230809+00:00",
   "target": "client",
-  "total_dependencies": 5,
-  "vulnerabilities": {
-    "critical": 0,
-    "high": 0,
-    "medium": 0,
-    "low": 0
-  },
-  "license_compliance": "ALL_PERMISSIVE"
+  "source": "web/package-lock.json",
+  "total_dependencies": 562,
+  "vulnerability_scan": "not_run_in_offline_packager",
+  "license_review_status": "lockfile_metadata_only_requires_legal_review"
 }

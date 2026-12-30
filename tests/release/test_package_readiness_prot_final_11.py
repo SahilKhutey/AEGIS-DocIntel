@@ -52,13 +52,25 @@ def load_module_from_path(name: str, path: Path):
 # PKG-001 through PKG-008: Installation, Launcher, Gateway, Auth
 # ─────────────────────────────────────────────────────────────────
 
-def test_pkg_001_installer_file_integrity():
-    """PKG-001: Installer and portable archives exist with verified checksums and signatures."""
+def test_pkg_001_installer_file_integrity(tmp_path: Path):
+    """PKG-001: Installer is a genuine PE32+ x64 executable that passes --verify, install, and uninstall."""
+    import struct
+    import subprocess
+
     assert INSTALLER_PATH.exists() and INSTALLER_PATH.stat().st_size > 1000
     assert PORTABLE_ZIP.exists() and PORTABLE_ZIP.stat().st_size > 1000
     assert MANIFEST_PATH.exists()
     assert CHECKSUMS_PATH.exists()
     assert SIGNATURE_PATH.exists()
+
+    # Validate genuine PE32+ (Windows x64) header rather than a stub MZ+ZIP wrapper
+    raw = INSTALLER_PATH.read_bytes()
+    assert raw[:2] == b"MZ", "Installer missing MZ DOS header"
+    e_lfanew = struct.unpack_from("<I", raw, 0x3C)[0]
+    assert e_lfanew + 6 < len(raw), "Invalid PE header offset (e_lfanew)"
+    assert raw[e_lfanew:e_lfanew + 4] == b"PE\x00\x00", "Installer missing PE signature"
+    machine = struct.unpack_from("<H", raw, e_lfanew + 4)[0]
+    assert machine == 0x8664, f"Expected AMD64 PE32+ (0x8664), got {hex(machine)}"
 
     with open(MANIFEST_PATH, "r", encoding="utf-8") as f:
         manifest = json.load(f)
@@ -70,6 +82,31 @@ def test_pkg_001_installer_file_integrity():
     # Verify portable SHA-256 matches manifest
     portable_entry = next(a for a in manifest["artifacts"] if a["filename"] == "AEGIS-DocIntel-Portable.zip")
     assert portable_entry["sha256"] == get_file_sha256(PORTABLE_ZIP)
+
+    # Execute real self-verify, silent install, and uninstall lifecycle
+    v_res = subprocess.run([str(INSTALLER_PATH), "--verify"], capture_output=True, text=True, timeout=30)
+    assert v_res.returncode == 0, f"--verify failed: {v_res.stdout}\n{v_res.stderr}"
+
+    install_dir = tmp_path / "aegis_install"
+    i_res = subprocess.run(
+        [str(INSTALLER_PATH), "--silent", "--no-shortcuts", "--install-dir", str(install_dir)],
+        capture_output=True,
+        text=True,
+        timeout=30,
+    )
+    assert i_res.returncode == 0, f"--silent install failed: {i_res.stdout}\n{i_res.stderr}"
+    assert (install_dir / "AEGIS-DocIntel.ps1").exists()
+    assert (install_dir / "keys" / "license-verification-public.pem").exists()
+    assert (install_dir / "uninstall.ps1").exists()
+
+    u_res = subprocess.run(
+        [str(INSTALLER_PATH), "--uninstall", "--no-shortcuts", "--install-dir", str(install_dir)],
+        capture_output=True,
+        text=True,
+        timeout=30,
+    )
+    assert u_res.returncode == 0, f"--uninstall failed: {u_res.stdout}\n{u_res.stderr}"
+    assert not (install_dir / "AEGIS-DocIntel.ps1").exists()
 
 
 def test_pkg_002_fresh_installation_package_structure():

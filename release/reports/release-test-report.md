@@ -2,13 +2,16 @@
 
 **Release Version:** 1.0.0-beta.1  
 **Platform:** Windows x64  
-**Commit SHA:** `4ea186d8cdf4a943fbf8fc4874be586c9e2eade3`  
-**Build ID:** `build-windows-x64-20261119091830-d879b509`  
-**Build Date:** 2026-11-19T09:18:30.063855+00:00  
+**Installer Format:** `pe32plus-self-extracting`  
+**Commit SHA:** `d0fc3fe0ee928faa61c8af1aae0d0f087de60c39`  
+**Build ID:** `build-windows-x64-20261230031307-172408d5`  
+**Build Date:** 2026-12-30T03:13:07.230809+00:00  
+**Frontend Bundled:** `False`  
 
 ## Artifact Verification Summary
-- **Windows Setup Installer:** `AEGIS-DocIntel-Setup.exe` (34163 bytes, SHA-256: `13b6f879c71bfbe08888fdcfd164cbe5018d4237ed8b9cc587ae4c7e51499a40`)
-- **Portable Zip Archive:** `AEGIS-DocIntel-Portable.zip` (34058 bytes, SHA-256: `8822a093d04901b481bb4c0a922c115a3e70abf276aa48483b4e0b91f2944993`)
-- **Release Manifest:** `release-manifest.json` (SHA-256: `5e77e5ee2838b92fd2af7ac36440a31e2139719d67cbda2a373ef0f22d967d72`)
-- **Cryptographic Signature:** Verified Ed25519 signature under key `aegis-release-ed25519-2026-01`.
-- **Zero-Leak Boundary Audit:** 100% passed (zero private keys, credentials, or proprietary source files).
+- **Windows Setup Installer:** `AEGIS-DocIntel-Setup.exe` (66,048 bytes, SHA-256: `d80169419b9a8837fed3758be112e13d627818874dcac95eabd8c708456331b3`)
+- **Portable Zip Archive:** `AEGIS-DocIntel-Portable.zip` (34,244 bytes, SHA-256: `f83eb3ec7b87b5dfed00d3d75d72110d70c57bdeb9b5a193361fc8467bc43438`)
+- **Release Manifest:** `release-manifest.json` (SHA-256: `756fcae9156a3264b70df0266b253bdbdc0eb88fdcdae6f1c9a79ba36d869b47`)
+- **CycloneDX SBOM:** `release/sbom/client.cdx.json` (562 components from `web/package-lock.json`)
+- **Cryptographic Signature:** Ed25519 signature under key `aegis-release-ed25519-2026-01` (`verified_with_public_key=True`).
+- **Zero-Leak Boundary Audit:** 32 files (72,079 bytes) scanned with 0 violations.

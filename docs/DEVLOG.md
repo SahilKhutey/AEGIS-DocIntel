@@ -2782,3 +2782,27 @@ Established a complete, auditable legal compliance programme connecting privacy 
     * 6 automated tests validating HTML comment generation, field length bounds, acceptance model, dry-run execution, SVG asset sizing (<3MB), and JSON schema field compatibility (6/6 passed).
     * Full launch test suite: 21/21 tests passed (100% green).
     * Code style: 0 ruff errors.
+
+
+---
+
+## PH-LAUNCH-05: Build Hardening — Real Windows x64 Installer, Chromium Asset Rendering & Orchestrator Fixes
+
+- **Session Date:** December 29–30, 2026
+- **Status:** **BUILD HARDENED (Genuine PE32+ Installer, 562-Pkg SBOM, Chromium-Rendered Assets, Honest MCP Orchestrator)**
+- **Key Defects Found & Resolved:**
+  1. **Fake Windows Installer Replaced with Real PE32+ x64 Executable:**
+     * Previous `build_production_package.py` emitted a stub `MZ` header prepended to a ZIP file.
+     * Implemented `release/installer-src/AegisInstaller.cs` compiled with `.NET Framework 4.x csc.exe (/platform:x64)` embedding `AEGIS-DocIntel-Portable.zip` and `app-icon.ico`.
+     * Supports `--verify`, `--install-dir`, `--silent`, `--no-shortcuts`, and `--uninstall` with zip-slip path traversal protection, manifest-tracked removal, and HKCU Uninstall registry integration.
+     * Fixed `AEGIS-DocIntel-Setup.iss` publisher (`Sahil Khutey / AEGIS-DocIntel`, removed inaccurate `Google DeepMind` attribution) and excluded `__pycache__`/`*.pyc`.
+  2. **Packaging Pipeline & Supply-Chain Integrity:**
+     * Fixed `build_production_package.py` to exclude `__pycache__` during scanning/zipping, syntax-check client scripts via temp `py_compile`, build CycloneDX 1.5 SBOM from the real `web/package-lock.json` (**562 components** vs hardcoded 5), remove hardcoded fake commit SHA fallback, and verify the Ed25519 manifest signature against `release/signatures/signing-key-metadata.json`.
+     * Upgraded `release/client-template/app/proxy/local_proxy.py` to `ThreadingTCPServer` with `PATCH`/`HEAD` support and dynamic loopback CORS origin matching.
+  3. **Product Hunt Visual Asset Rendering & Accuracy:**
+     * Replaced PyMuPDF SVG rasterizer (which dropped `<linearGradient>` and `<feDropShadow>` filters — hiding the logo shield and hero headline line 2) with headless Google Chrome rendering across all 14 PNGs at exact natural aspect ratios (`website-launch-banner.png` `1200x400`, `architecture-workflow.png` `1270x760`, plus added `twitter-card-1200x630.png`).
+     * Fixed text overflows in `gallery-02-workflow.svg` and `gallery-04-structured-output.svg`, math error `+37.7%` → `+37.8%`, internal `.internal` URL in `gallery-01-hero.svg`, premature `LIVE`/`FEATURED` claims in `website-launch-banner.svg`, `"0 Python files"` inaccuracy in `gallery-05-trust-security.svg`, and overclaims (`"100% grounded"`, `"Zero Hallucinations"`).
+  4. **Product Hunt MCP Orchestrator Fixes:**
+     * Updated `scripts/launch/mcp_product_hunt_orchestrator.py` to load canonical copy from `launch/product-hunt/listing/`, upload **PNG** files (not SVG, which `prepare_launch_asset` rejects), omit Product Hunt's own MCP server URL from `mcpServerUrls`, set `openSource: False` matching the dual-license terms in `launch/KNOWN_LIMITATIONS.md`, implement `PH-MCP-03`/`08`/`09`/`10`, and stop dry-run mode from faking live OAuth/pilot approvals.
+  5. **Honesty & Marketing Page Cleanup:**
+     * Updated `docs/TASKLOG.md` (fixed duplicate `## 2.` heading, accurate `PH-AC-01..12` and `PH-020` status), `PHASE_B_SECURITY_PRIVACY_BETA_SIGNOFF.md` (aligned with `KNOWN_LIMITATIONS.md` zero concluded external pilots), and `web/src/app/(marketing)/page.tsx` + `evaluation/page.tsx`.

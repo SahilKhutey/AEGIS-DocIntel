@@ -5,7 +5,7 @@
   <text x="120" y="230" fill="#ffffff" font-family="sans-serif" font-size="48" font-weight="800">AI-Powered Intelligence for</text>
   <text x="120" y="290" fill="#60a5fa" font-family="sans-serif" font-size="48" font-weight="800">Complex Documents</text>
   <text x="120" y="360" fill="#94a3b8" font-family="sans-serif" font-size="22">Reconstruct layout geometry. Optimize context density.</text>
-  <text x="120" y="395" fill="#94a3b8" font-family="sans-serif" font-size="22">Verify answers with 100% grounded spatial coordinate citations.</text>
+  <text x="120" y="395" fill="#94a3b8" font-family="sans-serif" font-size="22">Verify answers with verifiable spatial coordinate citations.</text>
   <rect x="120" y="450" width="240" height="50" rx="10" fill="#3b82f6"/>
   <text x="240" y="482" fill="#ffffff" font-family="sans-serif" font-size="17" font-weight="700" text-anchor="middle">Explore Evaluation ↗</text>
 </svg>

@@ -4,20 +4,28 @@
     <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ff6154"/><stop offset="100%" stop-color="#ff8976"/></linearGradient>
   </defs>
   <rect width="1200" height="400" fill="url(#bgB)"/>
-  <circle cx="950" cy="200" r="140" fill="#ff6154" opacity="0.08"/>
+  <circle cx="980" cy="200" r="145" fill="#3b82f6" opacity="0.10"/>
+  <circle cx="980" cy="200" r="108" fill="none" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.35"/>
+  <path d="M980 120 L1048 148 C1048 214 1020 264 980 302 C940 264 912 214 912 148 Z" fill="#1d4ed8" stroke="#60a5fa" stroke-width="2" opacity="0.92"/>
+  <rect x="948" y="160" width="64" height="84" rx="6" fill="#f8fafc"/>
+  <rect x="960" y="182" width="32" height="5" rx="2.5" fill="#3b82f6"/>
+  <rect x="960" y="196" width="40" height="4" rx="2" fill="#64748b"/>
+  <rect x="960" y="208" width="36" height="4" rx="2" fill="#64748b"/>
+  <circle cx="964" cy="226" r="4" fill="#10b981"/>
+  <rect x="974" y="223" width="24" height="5" rx="2.5" fill="#10b981"/>
 
-  <rect x="80" y="60" width="240" height="34" rx="17" fill="#2d1515" stroke="#ff6154" stroke-width="1.5"/>
-  <text x="200" y="82" fill="#ff8976" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">FEATURED ON PRODUCT HUNT</text>
+  <rect x="80" y="60" width="260" height="34" rx="17" fill="#1e3a8a" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="210" y="82" fill="#93c5fd" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">CONTROLLED EVALUATION BETA</text>
 
-  <text x="80" y="150" fill="#ffffff" font-family="sans-serif" font-size="44" font-weight="800">AEGIS-DocIntel is LIVE</text>
-  <text x="80" y="200" fill="#94a3b8" font-family="sans-serif" font-size="20">Join our controlled evaluation release. Turn complex documents</text>
-  <text x="80" y="230" fill="#94a3b8" font-family="sans-serif" font-size="20">into structured, mathematically grounded intelligence.</text>
+  <text x="80" y="150" fill="#ffffff" font-family="system-ui, sans-serif" font-size="44" font-weight="800">AEGIS-DocIntel Evaluation</text>
+  <text x="80" y="200" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="20">Join our controlled evaluation release. Turn complex documents</text>
+  <text x="80" y="230" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="20">into structured, citation-grounded intelligence.</text>
 
   <g transform="translate(80, 280)">
     <rect width="220" height="50" rx="8" fill="url(#glow)"/>
-    <text x="110" y="32" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle">Try Evaluation ↗</text>
+    <text x="110" y="32" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Try Evaluation ↗</text>
 
     <rect x="240" y="0" width="220" height="50" rx="8" fill="#1e293b" stroke="#334155"/>
-    <text x="350" y="32" fill="#e2e8f0" font-family="sans-serif" font-size="16" font-weight="600" text-anchor="middle">View Discussion 💬</text>
+    <text x="350" y="32" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Read Limitations →</text>
   </g>
 </svg>

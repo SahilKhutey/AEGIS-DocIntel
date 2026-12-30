@@ -1,13 +1,13 @@
 {
-  "scan_timestamp": "2026-11-19T09:18:30.063855+00:00",
+  "scan_timestamp": "2026-12-30T03:13:07.230809+00:00",
   "target": "windows-x64",
-  "gitleaks": {
-    "leaks_found": 0,
-    "status": "CLEAN"
-  },
   "boundary_scanner": {
+    "files_scanned": 32,
     "violations_found": 0,
     "status": "CLEAN"
   },
-  "verdict": "APPROVED"
+  "gitleaks": {
+    "status": "RUN_SEPARATELY"
+  },
+  "verdict": "BOUNDARY_CLEAN"
 }

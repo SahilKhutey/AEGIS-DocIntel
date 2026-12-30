@@ -22,7 +22,7 @@
 
   <!-- Badge -->
   <rect x="80" y="70" width="230" height="34" rx="17" fill="#1e3a8a" stroke="#3b82f6" stroke-width="1.5" />
-  <text x="195" y="92" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">AEGIS-DOCINTEL 0.1.0</text>
+  <text x="195" y="92" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">EVALUATION BETA</text>
 
   <!-- Headline -->
   <text x="80" y="160" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="800">Turn Complex Documents</text>
@@ -30,7 +30,7 @@
 
   <!-- Subheading -->
   <text x="80" y="270" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="400">Layout-aware spatial parsing, submodular knapsack context packing,</text>
-  <text x="80" y="300" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="400">and 100% grounded coordinate citations across multi-page files.</text>
+  <text x="80" y="300" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="400">and verifiable coordinate citations across multi-page files.</text>
 
   <!-- Feature Pills -->
   <g transform="translate(80, 340)">
@@ -54,7 +54,7 @@
     <circle cx="28" cy="23" r="6" fill="#ef4444" />
     <circle cx="48" cy="23" r="6" fill="#f59e0b" />
     <circle cx="68" cy="23" r="6" fill="#10b981" />
-    <text x="100" y="28" fill="#64748b" font-family="monospace" font-size="13">https://aegis-docintel.internal/workspace/ask-aegis</text>
+    <text x="100" y="28" fill="#94a3b8" font-family="monospace" font-size="13">http://127.0.0.1:3000/ask  (Local Evaluation Workbench)</text>
 
     <!-- Query bar -->
     <rect x="30" y="70" width="700" height="44" rx="8" fill="#0f172a" stroke="#3b82f6" />
@@ -73,7 +73,7 @@
     <line x1="780" y1="112" x2="1060" y2="112" stroke="#334155" />
     <text x="780" y="136" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12">Document: aegis_neural_hardware_v2.pdf</text>
     <text x="780" y="158" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12">Spatial Hash: sha256:7c9e12...b4</text>
-    <text x="780" y="180" fill="#10b981" font-family="system-ui, sans-serif" font-size="12">✓ Ed25519 Cryptographically Grounded</text>
-    <text x="780" y="202" fill="#64748b" font-family="system-ui, sans-serif" font-size="12">Zero Model Training Invariant Active</text>
+    <text x="780" y="180" fill="#10b981" font-family="system-ui, sans-serif" font-size="12">✓ Source Bounding Box Verified</text>
+    <text x="780" y="202" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Local Proxy · Tenant-Isolated Scope</text>
   </g>
 </svg>
